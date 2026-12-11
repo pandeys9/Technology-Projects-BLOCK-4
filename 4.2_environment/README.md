@@ -1,16 +1,6 @@
 
 # REPORT — Environmental Impacts of Data Centres & Digital Platforms
 
-> **Instructions**: Work in **pairs**. Use this template to write your 2–3 page Markdown report. Replace all prompts with your content and delete helper text.
-
-First, choose:
-- **One data‑centre operator** (e.g., AWS, Azure/Microsoft, Google, Equinix, Digital Realty, OVH) and
-- **One digital platform** (e.g., YouTube, Instagram, Netflix, TikTok, X, or a generative‑AI service).
-
-> Keep claims grounded in the companies’ published reports or reputable analyses. **Link and cite every number.**
-
----
-
 ## 1) Executive summary (≈150 words)
 this report examines the environmental impacts of google data centre and instagram as a digital platform.
 Google operates large data centers that consume electricty and water to support cloud computing, search, AI and other online services. its 2026 environmental report states that google contracted more than 12GW of additional clean energy in 2025 and replenished approximately 78% of its freshwater consumption.
@@ -51,29 +41,17 @@ nstagram relies on meta data centre infrastructure to store, process and deliver
 ---
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
-- **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
+For Google:
+Google should expand hourly and regional reporting of location-based carbon emissions and publish more detailed peak-day water consumption figures. It should prioritise carbon-free electricity procurement in regions where its data centres operate. This would make its environmental performance more transparent and help engineers make better decisions about workload location and timing.
+For Instagram (Meta):
+Meta should introduce carbon-aware scheduling for non-urgent background workloads, such as analytics and data processing. It should also improve video compression and delivery efficiency to reduce unnecessary energy consumption. These improvements could reduce emissions while keeping the main Instagram experience responsive for users.
+
 
 ---
 
 ## References (numbered list with links)
-*List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
-1. *Organisation/Report title (Year).* [Link](https://example.org)  
-2. *Provider tool or dashboard doc.* [Link](https://example.org)
+for all google:
+https://sustainability.google/files/google-2026-environmental-report.pdf
+for all intagram:
+https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf
 
-> **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
-
----
-
-## Optional appendix (delete if unused)
-- **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
-- **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
-- **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
-
----
-
-### Formatting hints (delete after drafting)
-- Use short paragraphs, bullets, and tables sparingly for clarity.
-- Keep units consistent (e.g., gCO₂/kWh; kgCO₂). If you compute anything, show the formula.
-- Prefer **location‑based** data for comparisons across regions/times; mention MB only to explain the accounting difference.
-- Avoid vague claims (e.g., “green”, “sustainable”) unless backed by a specific metric and citation.
